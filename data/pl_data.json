@@ -454,11 +454,11 @@
         },
         {
             "position": 2,
-            "name": "Brighton"
+            "name": "Man City"
         },
         {
             "position": 3,
-            "name": "Man City"
+            "name": "Brighton"
         },
         {
             "position": 4,
@@ -478,43 +478,43 @@
         },
         {
             "position": 8,
-            "name": "Chelsea"
-        },
-        {
-            "position": 9,
-            "name": "Everton"
-        },
-        {
-            "position": 10,
             "name": "Spurs"
         },
         {
-            "position": 11,
+            "position": 9,
             "name": "Hull City"
         },
         {
-            "position": 12,
-            "name": "Aston Villa"
+            "position": 10,
+            "name": "Everton"
         },
         {
-            "position": 13,
+            "position": 11,
+            "name": "Chelsea"
+        },
+        {
+            "position": 12,
             "name": "Newcastle"
         },
         {
+            "position": 13,
+            "name": "Aston Villa"
+        },
+        {
             "position": 14,
-            "name": "Coventry City"
+            "name": "Nott'm Forest"
         },
         {
             "position": 15,
-            "name": "Fulham"
-        },
-        {
-            "position": 16,
             "name": "Ipswich Town"
         },
         {
+            "position": 16,
+            "name": "Coventry City"
+        },
+        {
             "position": 17,
-            "name": "Nott'm Forest"
+            "name": "Fulham"
         },
         {
             "position": 18,
