@@ -11,18 +11,13 @@
             "goals_scored": 7
         },
         {
-            "first_name": "Francisco Evanilson",
-            "second_name": "de Lima Barbosa",
-            "goals_scored": 6
-        },
-        {
             "first_name": "Marcus",
             "second_name": "Tavernier",
             "goals_scored": 6
         },
         {
-            "first_name": "Thierno",
-            "second_name": "Barry",
+            "first_name": "Francisco Evanilson",
+            "second_name": "de Lima Barbosa",
             "goals_scored": 6
         },
         {
@@ -31,13 +26,13 @@
             "goals_scored": 6
         },
         {
-            "first_name": "Dominic",
-            "second_name": "Calvert-Lewin",
-            "goals_scored": 5
+            "first_name": "Thierno",
+            "second_name": "Barry",
+            "goals_scored": 6
         },
         {
-            "first_name": "Rayan",
-            "second_name": "Cherki",
+            "first_name": "Dominic",
+            "second_name": "Calvert-Lewin",
             "goals_scored": 5
         },
         {
@@ -46,8 +41,8 @@
             "goals_scored": 5
         },
         {
-            "first_name": "Morgan",
-            "second_name": "Rogers",
+            "first_name": "Rayan",
+            "second_name": "Cherki",
             "goals_scored": 5
         },
         {
@@ -56,13 +51,23 @@
             "goals_scored": 5
         },
         {
+            "first_name": "Morgan",
+            "second_name": "Rogers",
+            "goals_scored": 5
+        },
+        {
+            "first_name": "Bruno",
+            "second_name": "Borges Fernandes",
+            "goals_scored": 4
+        },
+        {
             "first_name": "Harvey",
             "second_name": "Barnes",
             "goals_scored": 4
         },
         {
-            "first_name": "Kai",
-            "second_name": "Havertz",
+            "first_name": "Noah",
+            "second_name": "Okafor",
             "goals_scored": 4
         },
         {
@@ -81,13 +86,8 @@
             "goals_scored": 4
         },
         {
-            "first_name": "Noah",
-            "second_name": "Okafor",
-            "goals_scored": 4
-        },
-        {
-            "first_name": "Bruno",
-            "second_name": "Borges Fernandes",
+            "first_name": "Kai",
+            "second_name": "Havertz",
             "goals_scored": 4
         },
         {
@@ -96,8 +96,8 @@
             "goals_scored": 4
         },
         {
-            "first_name": "Alysson Edward Franco",
-            "second_name": "da Rocha dos Santos",
+            "first_name": "Liam",
+            "second_name": "Delap",
             "goals_scored": 3
         }
     ],
@@ -188,18 +188,18 @@
             "assists": 4
         },
         {
-            "first_name": "Abdoul",
-            "second_name": "Ouattara",
-            "assists": 3
-        },
-        {
-            "first_name": "Daichi",
-            "second_name": "Kamada",
+            "first_name": "Antoine",
+            "second_name": "Semenyo",
             "assists": 3
         },
         {
             "first_name": "Yéremy",
             "second_name": "Pino Santos",
+            "assists": 3
+        },
+        {
+            "first_name": "Andrew",
+            "second_name": "Robertson",
             "assists": 3
         }
     ],
@@ -357,13 +357,13 @@
             "total_points": 78
         },
         {
-            "first_name": "Pascal",
-            "second_name": "Groß",
+            "first_name": "Marcus",
+            "second_name": "Tavernier",
             "total_points": 76
         },
         {
-            "first_name": "Marcus",
-            "second_name": "Tavernier",
+            "first_name": "Pascal",
+            "second_name": "Groß",
             "total_points": 76
         },
         {
@@ -437,9 +437,9 @@
             "total_points": 61
         },
         {
-            "first_name": "Harvey",
-            "second_name": "Barnes",
-            "total_points": 60
+            "first_name": "Jack",
+            "second_name": "Rudoni",
+            "total_points": 61
         },
         {
             "first_name": "James",
@@ -1372,8 +1372,8 @@
         },
         {
             "gameweek": 13,
-            "team_h_score": null,
-            "team_a_score": null,
+            "team_h_score": 2.0,
+            "team_a_score": 0.0,
             "home_team": "Coventry City",
             "away_team": "Ipswich Town"
         },
