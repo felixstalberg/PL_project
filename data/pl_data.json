@@ -458,43 +458,43 @@
         },
         {
             "position": 3,
-            "name": "Liverpool"
-        },
-        {
-            "position": 4,
             "name": "Brighton"
         },
         {
-            "position": 5,
-            "name": "Leeds"
+            "position": 4,
+            "name": "Liverpool"
         },
         {
-            "position": 6,
+            "position": 5,
             "name": "Brentford"
         },
         {
-            "position": 7,
-            "name": "Chelsea"
-        },
-        {
-            "position": 8,
-            "name": "Bournemouth"
-        },
-        {
-            "position": 9,
+            "position": 6,
             "name": "Hull City"
         },
         {
-            "position": 10,
-            "name": "Spurs"
+            "position": 7,
+            "name": "Leeds"
         },
         {
-            "position": 11,
+            "position": 8,
+            "name": "Chelsea"
+        },
+        {
+            "position": 9,
             "name": "Aston Villa"
         },
         {
-            "position": 12,
+            "position": 10,
             "name": "Newcastle"
+        },
+        {
+            "position": 11,
+            "name": "Bournemouth"
+        },
+        {
+            "position": 12,
+            "name": "Spurs"
         },
         {
             "position": 13,
@@ -502,11 +502,11 @@
         },
         {
             "position": 14,
-            "name": "Coventry City"
+            "name": "Nott'm Forest"
         },
         {
             "position": 15,
-            "name": "Nott'm Forest"
+            "name": "Coventry City"
         },
         {
             "position": 16,
@@ -514,11 +514,11 @@
         },
         {
             "position": 17,
-            "name": "Ipswich Town"
+            "name": "Sunderland"
         },
         {
             "position": 18,
-            "name": "Sunderland"
+            "name": "Ipswich Town"
         },
         {
             "position": 19,
