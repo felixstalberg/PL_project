@@ -16,6 +16,11 @@
             "goals_scored": 9
         },
         {
+            "first_name": "Alysson Edward Franco",
+            "second_name": "da Rocha dos Santos",
+            "goals_scored": 8
+        },
+        {
             "first_name": "Harvey",
             "second_name": "Barnes",
             "goals_scored": 8
@@ -48,11 +53,6 @@
         {
             "first_name": "Pascal",
             "second_name": "Groß",
-            "goals_scored": 6
-        },
-        {
-            "first_name": "Alysson Edward Franco",
-            "second_name": "da Rocha dos Santos",
             "goals_scored": 6
         },
         {
@@ -113,9 +113,9 @@
             "assists": 7
         },
         {
-            "first_name": "Declan",
-            "second_name": "Rice",
-            "assists": 6
+            "first_name": "Johan",
+            "second_name": "Manzambi",
+            "assists": 7
         },
         {
             "first_name": "Pascal",
@@ -133,9 +133,9 @@
             "assists": 6
         },
         {
-            "first_name": "Bradley",
-            "second_name": "Barcola",
-            "assists": 5
+            "first_name": "Declan",
+            "second_name": "Rice",
+            "assists": 6
         },
         {
             "first_name": "Darío",
@@ -153,8 +153,8 @@
             "assists": 5
         },
         {
-            "first_name": "John",
-            "second_name": "McGinn",
+            "first_name": "Bradley",
+            "second_name": "Barcola",
             "assists": 5
         },
         {
@@ -163,8 +163,8 @@
             "assists": 5
         },
         {
-            "first_name": "Johan",
-            "second_name": "Manzambi",
+            "first_name": "John",
+            "second_name": "McGinn",
             "assists": 5
         },
         {
@@ -268,10 +268,24 @@
             "goal_involvements": 11
         },
         {
-            "first_name": "Cole",
-            "second_name": "Palmer",
-            "goals_scored": 4,
-            "assists": 5,
+            "first_name": "Alysson Edward Franco",
+            "second_name": "da Rocha dos Santos",
+            "goals_scored": 8,
+            "assists": 2,
+            "goal_involvements": 10
+        },
+        {
+            "first_name": "Johan",
+            "second_name": "Manzambi",
+            "goals_scored": 3,
+            "assists": 7,
+            "goal_involvements": 10
+        },
+        {
+            "first_name": "Thierno",
+            "second_name": "Barry",
+            "goals_scored": 7,
+            "assists": 2,
             "goal_involvements": 9
         },
         {
@@ -282,10 +296,10 @@
             "goal_involvements": 9
         },
         {
-            "first_name": "Thierno",
-            "second_name": "Barry",
-            "goals_scored": 7,
-            "assists": 2,
+            "first_name": "Cole",
+            "second_name": "Palmer",
+            "goals_scored": 4,
+            "assists": 5,
             "goal_involvements": 9
         },
         {
@@ -296,24 +310,10 @@
             "goal_involvements": 9
         },
         {
-            "first_name": "Yéremy",
-            "second_name": "Pino Santos",
-            "goals_scored": 3,
-            "assists": 5,
-            "goal_involvements": 8
-        },
-        {
             "first_name": "Joško",
             "second_name": "Gvardiol",
             "goals_scored": 1,
             "assists": 7,
-            "goal_involvements": 8
-        },
-        {
-            "first_name": "Maxim",
-            "second_name": "De Cuyper",
-            "goals_scored": 2,
-            "assists": 6,
             "goal_involvements": 8
         },
         {
@@ -324,17 +324,10 @@
             "goal_involvements": 8
         },
         {
-            "first_name": "Charalampos",
-            "second_name": "Kostoulas",
-            "goals_scored": 4,
-            "assists": 4,
-            "goal_involvements": 8
-        },
-        {
-            "first_name": "João Pedro",
-            "second_name": "Junqueira de Jesus",
-            "goals_scored": 5,
-            "assists": 3,
+            "first_name": "Alexander",
+            "second_name": "Isak",
+            "goals_scored": 7,
+            "assists": 1,
             "goal_involvements": 8
         },
         {
@@ -342,6 +335,13 @@
             "second_name": "Ouattara",
             "goals_scored": 3,
             "assists": 5,
+            "goal_involvements": 8
+        },
+        {
+            "first_name": "Maxim",
+            "second_name": "De Cuyper",
+            "goals_scored": 2,
+            "assists": 6,
             "goal_involvements": 8
         }
     ],
@@ -417,14 +417,14 @@
             "total_points": 83
         },
         {
-            "first_name": "Dominic",
-            "second_name": "Calvert-Lewin",
+            "first_name": "Nicolas",
+            "second_name": "Jackson",
             "total_points": 83
         },
         {
-            "first_name": "James",
-            "second_name": "Hill",
-            "total_points": 82
+            "first_name": "Dominic",
+            "second_name": "Calvert-Lewin",
+            "total_points": 83
         },
         {
             "first_name": "Francisco Evanilson",
@@ -437,9 +437,9 @@
             "total_points": 82
         },
         {
-            "first_name": "Nicolas",
-            "second_name": "Jackson",
-            "total_points": 81
+            "first_name": "James",
+            "second_name": "Hill",
+            "total_points": 82
         },
         {
             "first_name": "Lewis",
@@ -1645,8 +1645,8 @@
         },
         {
             "gameweek": 16,
-            "team_h_score": null,
-            "team_a_score": null,
+            "team_h_score": 0.0,
+            "team_a_score": 2.0,
             "home_team": "Chelsea",
             "away_team": "Aston Villa"
         },
