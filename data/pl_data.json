@@ -466,27 +466,27 @@
         },
         {
             "position": 5,
-            "name": "Brentford"
-        },
-        {
-            "position": 6,
-            "name": "Hull City"
-        },
-        {
-            "position": 7,
             "name": "Leeds"
         },
         {
-            "position": 8,
-            "name": "Chelsea"
+            "position": 6,
+            "name": "Brentford"
         },
         {
-            "position": 9,
+            "position": 7,
             "name": "Aston Villa"
         },
         {
-            "position": 10,
+            "position": 8,
             "name": "Newcastle"
+        },
+        {
+            "position": 9,
+            "name": "Hull City"
+        },
+        {
+            "position": 10,
+            "name": "Chelsea"
         },
         {
             "position": 11,
@@ -498,11 +498,11 @@
         },
         {
             "position": 13,
-            "name": "Everton"
+            "name": "Nott'm Forest"
         },
         {
             "position": 14,
-            "name": "Nott'm Forest"
+            "name": "Everton"
         },
         {
             "position": 15,
@@ -510,23 +510,23 @@
         },
         {
             "position": 16,
-            "name": "Fulham"
-        },
-        {
-            "position": 17,
             "name": "Sunderland"
         },
         {
+            "position": 17,
+            "name": "Fulham"
+        },
+        {
             "position": 18,
-            "name": "Ipswich Town"
+            "name": "Crystal Palace"
         },
         {
             "position": 19,
-            "name": "Man Utd"
+            "name": "Ipswich Town"
         },
         {
             "position": 20,
-            "name": "Crystal Palace"
+            "name": "Man Utd"
         }
     ],
     "matches": [
