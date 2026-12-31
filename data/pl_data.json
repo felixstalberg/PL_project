@@ -379,7 +379,7 @@
         {
             "first_name": "Bruno",
             "second_name": "Borges Fernandes",
-            "total_points": 102
+            "total_points": 100
         },
         {
             "first_name": "Bart",
@@ -466,35 +466,35 @@
         },
         {
             "position": 5,
-            "name": "Aston Villa"
-        },
-        {
-            "position": 6,
             "name": "Leeds"
         },
         {
-            "position": 7,
+            "position": 6,
             "name": "Brentford"
         },
         {
-            "position": 8,
+            "position": 7,
             "name": "Chelsea"
         },
         {
-            "position": 9,
-            "name": "Hull City"
+            "position": 8,
+            "name": "Aston Villa"
         },
         {
-            "position": 10,
+            "position": 9,
             "name": "Newcastle"
         },
         {
+            "position": 10,
+            "name": "Bournemouth"
+        },
+        {
             "position": 11,
-            "name": "Spurs"
+            "name": "Hull City"
         },
         {
             "position": 12,
-            "name": "Bournemouth"
+            "name": "Spurs"
         },
         {
             "position": 13,
@@ -506,15 +506,15 @@
         },
         {
             "position": 15,
-            "name": "Sunderland"
+            "name": "Man Utd"
         },
         {
             "position": 16,
-            "name": "Coventry City"
+            "name": "Sunderland"
         },
         {
             "position": 17,
-            "name": "Man Utd"
+            "name": "Coventry City"
         },
         {
             "position": 18,
