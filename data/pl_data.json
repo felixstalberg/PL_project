@@ -11,13 +11,13 @@
             "goals_scored": 11
         },
         {
-            "first_name": "Nicolas",
-            "second_name": "Jackson",
+            "first_name": "Harvey",
+            "second_name": "Barnes",
             "goals_scored": 10
         },
         {
-            "first_name": "Harvey",
-            "second_name": "Barnes",
+            "first_name": "Nicolas",
+            "second_name": "Jackson",
             "goals_scored": 10
         },
         {
@@ -26,13 +26,13 @@
             "goals_scored": 9
         },
         {
-            "first_name": "Alysson Edward Franco",
-            "second_name": "da Rocha dos Santos",
+            "first_name": "Bruno",
+            "second_name": "Borges Fernandes",
             "goals_scored": 8
         },
         {
-            "first_name": "Bruno",
-            "second_name": "Borges Fernandes",
+            "first_name": "Alysson Edward Franco",
+            "second_name": "da Rocha dos Santos",
             "goals_scored": 8
         },
         {
@@ -61,8 +61,8 @@
             "goals_scored": 7
         },
         {
-            "first_name": "Liam",
-            "second_name": "Delap",
+            "first_name": "Charalampos",
+            "second_name": "Kostoulas",
             "goals_scored": 6
         },
         {
@@ -76,14 +76,19 @@
             "goals_scored": 6
         },
         {
-            "first_name": "Charalampos",
-            "second_name": "Kostoulas",
-            "goals_scored": 6
-        },
-        {
             "first_name": "Francisco Evanilson",
             "second_name": "de Lima Barbosa",
             "goals_scored": 6
+        },
+        {
+            "first_name": "Liam",
+            "second_name": "Delap",
+            "goals_scored": 6
+        },
+        {
+            "first_name": "Rayan",
+            "second_name": "Cherki",
+            "goals_scored": 5
         },
         {
             "first_name": "Noah",
@@ -93,11 +98,6 @@
         {
             "first_name": "Jack",
             "second_name": "Rudoni",
-            "goals_scored": 5
-        },
-        {
-            "first_name": "Martin",
-            "second_name": "Ødegaard",
             "goals_scored": 5
         }
     ],
@@ -128,18 +128,8 @@
             "assists": 7
         },
         {
-            "first_name": "Pedro",
-            "second_name": "Lomba Neto",
-            "assists": 6
-        },
-        {
             "first_name": "Declan",
             "second_name": "Rice",
-            "assists": 6
-        },
-        {
-            "first_name": "Cole",
-            "second_name": "Palmer",
             "assists": 6
         },
         {
@@ -148,33 +138,23 @@
             "assists": 6
         },
         {
+            "first_name": "Cole",
+            "second_name": "Palmer",
+            "assists": 6
+        },
+        {
+            "first_name": "Pedro",
+            "second_name": "Lomba Neto",
+            "assists": 6
+        },
+        {
             "first_name": "Igor Thiago",
             "second_name": "Nascimento Rodrigues",
             "assists": 6
         },
         {
-            "first_name": "Bradley",
-            "second_name": "Barcola",
-            "assists": 5
-        },
-        {
-            "first_name": "Bruno",
-            "second_name": "Borges Fernandes",
-            "assists": 5
-        },
-        {
-            "first_name": "Francisco Evanilson",
-            "second_name": "de Lima Barbosa",
-            "assists": 5
-        },
-        {
             "first_name": "Benjamin",
             "second_name": "White",
-            "assists": 5
-        },
-        {
-            "first_name": "Charalampos",
-            "second_name": "Kostoulas",
             "assists": 5
         },
         {
@@ -183,13 +163,33 @@
             "assists": 5
         },
         {
+            "first_name": "Charalampos",
+            "second_name": "Kostoulas",
+            "assists": 5
+        },
+        {
             "first_name": "Morgan",
             "second_name": "Rogers",
             "assists": 5
         },
         {
-            "first_name": "Darío",
-            "second_name": "Osorio",
+            "first_name": "Bradley",
+            "second_name": "Barcola",
+            "assists": 5
+        },
+        {
+            "first_name": "Iliman",
+            "second_name": "Ndiaye",
+            "assists": 5
+        },
+        {
+            "first_name": "Francisco Evanilson",
+            "second_name": "de Lima Barbosa",
+            "assists": 5
+        },
+        {
+            "first_name": "Bruno",
+            "second_name": "Borges Fernandes",
             "assists": 5
         },
         {
@@ -198,8 +198,8 @@
             "assists": 5
         },
         {
-            "first_name": "Dango",
-            "second_name": "Ouattara",
+            "first_name": "Darío",
+            "second_name": "Osorio",
             "assists": 5
         }
     ],
@@ -210,6 +210,13 @@
             "goals_scored": 16,
             "assists": 1,
             "goal_involvements": 17
+        },
+        {
+            "first_name": "Harvey",
+            "second_name": "Barnes",
+            "goals_scored": 10,
+            "assists": 4,
+            "goal_involvements": 14
         },
         {
             "first_name": "Dominic",
@@ -223,13 +230,6 @@
             "second_name": "Wirtz",
             "goals_scored": 4,
             "assists": 10,
-            "goal_involvements": 14
-        },
-        {
-            "first_name": "Harvey",
-            "second_name": "Barnes",
-            "goals_scored": 10,
-            "assists": 4,
             "goal_involvements": 14
         },
         {
@@ -247,10 +247,10 @@
             "goal_involvements": 13
         },
         {
-            "first_name": "Nicolas",
-            "second_name": "Jackson",
-            "goals_scored": 10,
-            "assists": 2,
+            "first_name": "Morgan",
+            "second_name": "Rogers",
+            "goals_scored": 7,
+            "assists": 5,
             "goal_involvements": 12
         },
         {
@@ -261,25 +261,18 @@
             "goal_involvements": 12
         },
         {
+            "first_name": "Nicolas",
+            "second_name": "Jackson",
+            "goals_scored": 10,
+            "assists": 2,
+            "goal_involvements": 12
+        },
+        {
             "first_name": "Johan",
             "second_name": "Manzambi",
             "goals_scored": 3,
             "assists": 9,
             "goal_involvements": 12
-        },
-        {
-            "first_name": "Morgan",
-            "second_name": "Rogers",
-            "goals_scored": 7,
-            "assists": 5,
-            "goal_involvements": 12
-        },
-        {
-            "first_name": "Francisco Evanilson",
-            "second_name": "de Lima Barbosa",
-            "goals_scored": 6,
-            "assists": 5,
-            "goal_involvements": 11
         },
         {
             "first_name": "Charalampos",
@@ -296,11 +289,11 @@
             "goal_involvements": 11
         },
         {
-            "first_name": "Igor Thiago",
-            "second_name": "Nascimento Rodrigues",
-            "goals_scored": 4,
-            "assists": 6,
-            "goal_involvements": 10
+            "first_name": "Francisco Evanilson",
+            "second_name": "de Lima Barbosa",
+            "goals_scored": 6,
+            "assists": 5,
+            "goal_involvements": 11
         },
         {
             "first_name": "Cole",
@@ -317,6 +310,13 @@
             "goal_involvements": 10
         },
         {
+            "first_name": "Igor Thiago",
+            "second_name": "Nascimento Rodrigues",
+            "goals_scored": 4,
+            "assists": 6,
+            "goal_involvements": 10
+        },
+        {
             "first_name": "Joško",
             "second_name": "Gvardiol",
             "goals_scored": 1,
@@ -324,10 +324,10 @@
             "goal_involvements": 9
         },
         {
-            "first_name": "Thierno",
-            "second_name": "Barry",
-            "goals_scored": 7,
-            "assists": 2,
+            "first_name": "Maxim",
+            "second_name": "De Cuyper",
+            "goals_scored": 2,
+            "assists": 7,
             "goal_involvements": 9
         },
         {
@@ -382,19 +382,9 @@
             "total_points": 103
         },
         {
-            "first_name": "Jayden",
-            "second_name": "Bogle",
-            "total_points": 101
-        },
-        {
             "first_name": "Bruno",
             "second_name": "Borges Fernandes",
             "total_points": 100
-        },
-        {
-            "first_name": "Tarik",
-            "second_name": "Muharemović",
-            "total_points": 99
         },
         {
             "first_name": "Bart",
@@ -407,9 +397,14 @@
             "total_points": 97
         },
         {
-            "first_name": "James",
-            "second_name": "Trafford",
-            "total_points": 97
+            "first_name": "Jayden",
+            "second_name": "Bogle",
+            "total_points": 95
+        },
+        {
+            "first_name": "Tarik",
+            "second_name": "Muharemović",
+            "total_points": 94
         },
         {
             "first_name": "Nicolas",
@@ -423,8 +418,13 @@
         },
         {
             "first_name": "James",
-            "second_name": "Justin",
+            "second_name": "Trafford",
             "total_points": 93
+        },
+        {
+            "first_name": "James",
+            "second_name": "Justin",
+            "total_points": 89
         },
         {
             "first_name": "Gabriel",
@@ -442,8 +442,8 @@
             "total_points": 87
         },
         {
-            "first_name": "Johan",
-            "second_name": "Manzambi",
+            "first_name": "Martin",
+            "second_name": "Ødegaard",
             "total_points": 87
         }
     ],
@@ -1793,7 +1793,7 @@
         {
             "gameweek": 19,
             "team_h_score": 3.0,
-            "team_a_score": 0.0,
+            "team_a_score": 1.0,
             "home_team": "Leeds",
             "away_team": "Everton"
         },
